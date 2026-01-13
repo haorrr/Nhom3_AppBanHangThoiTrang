@@ -17,7 +17,7 @@ if sys.platform == 'win32':
 
 from gradio_client import Client, handle_file
 
-HF_TOKEN = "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"
+HF_TOKEN = ""
 
 def log(message):
     print(message, file=sys.stderr)
