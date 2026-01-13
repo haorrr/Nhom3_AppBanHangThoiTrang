@@ -1,0 +1,52 @@
+name: shop_mobile_app
+description: Thời Trang XYZ Mobile App
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  fl_chart: ^0.68.0
+  url_launcher: ^6.2.1
+  flutter:
+    sdk: flutter
+  # ... các dependencies khác của bạn
+  google_sign_in: ^6.1.6  # Sử dụng phiên bản mới nhất
+  # Thư viện để hiển thị model 3D (hỗ trợ GLTF/GLB)
+  model_viewer_plus: ^1.7.0
+  # State management
+  provider: ^6.0.5
+
+  # HTTP client
+  http: ^0.13.5
+  
+  # HTTP Parser (cần cho upload file trên web)
+  http_parser: ^4.0.2
+
+  # Local storage
+  shared_preferences: ^2.0.17
+
+  # UI components
+  cupertino_icons: ^1.0.2
+
+  # File Picker (upload ảnh/file từ thiết bị - hỗ trợ cả web)
+  file_picker: ^8.0.0
+
+  # Thư viện gọi API mạnh mẽ, hỗ trợ upload file tốt hơn http
+  dio: ^5.4.0 
+  # Thư viện chọn ảnh từ thư viện/camera
+  image_picker: ^1.0.7
+  # (Tùy chọn) Để hiển thị ảnh cache tốt hơn
+  cached_network_image: ^3.3.1 
+  # Xử lý đường dẫn file
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
